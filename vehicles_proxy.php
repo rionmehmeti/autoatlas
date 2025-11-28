@@ -2,7 +2,7 @@
 // proxy.php
 
 // Your API key
-$apiKey = 'GOX1d71pmEdydRctioXunqWsKSODNftB';
+$apiKey = 'ollmzkhaY0tRQq30s3ldPmXIYQnmOe6h';
 
 // Base API URL
 $baseURL = 'https://encar-api.site/api/v1/cars';

@@ -48,7 +48,7 @@ $api_url = "https://encar-api.site/api/v1/cars?" . http_build_query($api_params)
 $ch = curl_init($api_url);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 curl_setopt($ch, CURLOPT_HTTPHEADER, [
-    "X-API-Key: GOX1d71pmEdydRctioXunqWsKSODNftB"
+    "X-API-Key: ollmzkhaY0tRQq30s3ldPmXIYQnmOe6h"
 ]);
 
 $response = curl_exec($ch);

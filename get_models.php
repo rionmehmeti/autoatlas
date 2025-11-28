@@ -13,7 +13,7 @@ if (!isset($_GET['brand']) || empty($_GET['brand'])) {
 
 $brand = rawurlencode($_GET['brand']);
 $baseURL = 'https://encar-api.site/api/v1';
-$apiKey = 'GOX1d71pmEdydRctioXunqWsKSODNftB'; 
+$apiKey = 'ollmzkhaY0tRQq30s3ldPmXIYQnmOe6h'; 
 
 // Initialize cURL
 $curl = curl_init();

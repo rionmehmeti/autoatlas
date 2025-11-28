@@ -12,7 +12,7 @@ if ($car_id <= 0) {
 
 // API endpoint
 $api_url = "https://encar-api.site/api/v1/cars/{$car_id}";
-$api_key = "GOX1d71pmEdydRctioXunqWsKSODNftB"; // <-- put your actual API key here
+$api_key = "ollmzkhaY0tRQq30s3ldPmXIYQnmOe6h"; // <-- put your actual API key here
 
 // Initialize cURL
 $ch = curl_init();
