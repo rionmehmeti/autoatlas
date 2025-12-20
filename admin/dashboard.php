@@ -292,7 +292,7 @@ if ($exchangeRate === null) {
             <h1 class="text-3xl font-extrabold text-gray-800"><?= htmlspecialchars(APP_NAME) ?></h1>
             <a href="/">
                 <div>
-                    <img class="h-24" src="../assets/images/logo_png.png">
+                    <img class="h-24" src="../assets/images/logo.png">
                 </div>
             </a>
         </div>
@@ -320,6 +320,7 @@ if ($exchangeRate === null) {
                 <span>Total vetura te shikuara</span>
             </div>
         </div>
+
 
         <div class="bg-white rounded-lg shadow-lg p-6">
             <h2 class="text-2xl font-bold text-gray-800 mb-4">Tarifat</h2>
@@ -365,7 +366,7 @@ if ($exchangeRate === null) {
                                     <button type="submit" 
                                             name="delete_fee"
                                             class="py-2 px-4 text-sm font-medium rounded-lg border border-transparent bg-red-600 text-white hover:bg-red-700 focus:outline-none"
-                                            onclick="return confirm('Are you sure you want to delete the fee range <?= htmlspecialchars($fee['range']) ?>?')">
+                                            onclick="return confirm('A jeni te sigurte te fshini <?= htmlspecialchars($fee['range']) ?>?')">
                                         Fshij
                                     </button>
                                 </div>
